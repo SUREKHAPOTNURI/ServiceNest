@@ -1,0 +1,72 @@
+.service-container {
+  font-family: Arial;
+  background: #fff0f5;
+  min-height: 100vh;
+}
+
+/* COMMON HERO STYLE */
+.service-hero {
+  text-align: center;
+  padding: 50px;
+  color: white;
+}
+
+/* 💄 Beautician Theme */
+.service-hero.beautician {
+  background: linear-gradient(135deg, #ff4da6, #ff99cc);
+}
+
+/* 📸 Photographer Theme */
+.service-hero.photographer {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* 🎉 Decoration Theme (for next pages) */
+.service-hero.decoration {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+/* CONTENT LAYOUT */
+.service-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.service-content img {
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* TEXT SECTION */
+.service-info {
+  max-width: 400px;
+}
+
+.service-info h2 {
+  color: #ff4da6;
+}
+
+.service-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.service-info li {
+  margin: 8px 0;
+}
+
+/* BUTTON */
+.service-info button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #ff4da6;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
