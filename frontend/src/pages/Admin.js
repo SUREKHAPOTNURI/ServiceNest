@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import axios from "axios";
+import api from "../api";
 import "../styles/Bookingform.css";
 
 function Admin() {
@@ -14,7 +14,7 @@ function Admin() {
   const fetchBookings = async () => {
     try {
       setLoading(true);
-      const response = await axios.get("http://localhost:5001/api/bookings");
+      const response = await api.get("/bookings");
       setBookings(response.data);
       setError("");
     } catch (err) {

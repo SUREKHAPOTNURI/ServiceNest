@@ -1,6 +1,6 @@
 ﻿import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import axios from "axios";
+import api from "../api";
 import "./Booking.css";
 
 export default function Booking() {
@@ -64,7 +64,7 @@ export default function Booking() {
     };
 
     try {
-      await axios.post("http://localhost:5001/api/bookings", bookingPayload);
+      await api.post("/bookings", bookingPayload);
       navigate("/success", { state: bookingPayload });
     } catch (err) {
       console.error(err);
